@@ -1,0 +1,17 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" ?>
+<suite name="Buggy Rating Suite" verbose="1" parallel="false">
+
+  <!-- Global listener so all tests capture screenshots -->
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+  </listeners>
+
+  <test name="Functional Tests">
+    <classes>
+      <class name="tests.RegistrationTests"/>
+      <class name="tests.VoteTests"/>
+      <class name="tests.RankTests"/>
+    </classes>
+  </test>
+</suite>
